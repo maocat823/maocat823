@@ -25,7 +25,7 @@
 - **也在摸索**　HTML、CSS、Python 和 Java。
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,git,docker,html,css,python,java,vscode&amp;theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c%2Cgit%2Cdocker%2Chtml%2Ccss%2Cpython%2Cjava%2Cvscode&amp;theme=dark">
   <img width="288" src="https://skillicons.dev/icons?i=c,git,docker,html,css,python,java,vscode&amp;theme=light" alt="C、Git、Docker、HTML、CSS、Python、Java、VS Code">
 </picture>
 
