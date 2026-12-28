@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="54" viewBox="0 0 960 54" preserveAspectRatio="none">
+  <style>
+    svg {color:#42859a}
+    @media(prefers-color-scheme:dark){svg{color:#86bacd}}
+    @keyframes tide{to{transform:translateX(-480px)}}
+    @media(prefers-reduced-motion:no-preference){.back{animation:tide 22s linear infinite}.front{animation:tide 30s linear infinite reverse}}
+  </style>
+  <defs>
+    <path id="wave" d="M0 26Q120-3 240 26t240 0t240 0t240 0t240 0t240 0v40H0z" fill="currentColor"/>
+    <path id="foam" d="M4 28q66-16 131-13m121 18q60 13 118 8m110-13q66-16 131-13m121 18q60 13 118 8m110-13q66-16 131-13m121 18q60 13 118 8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+  </defs>
+  <g class="back"><use href="#wave" opacity=".13" transform="translate(0 -6)"/></g>
+  <g class="front"><use href="#wave" opacity=".20" transform="translate(0 6)"/><use href="#foam" opacity=".32"/></g>
+</svg>

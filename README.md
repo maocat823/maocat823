@@ -1,51 +1,51 @@
-<div align="center">
-
-# Hi there, I'm MaoCat 👋
-
-### Computer Science Student · C Learner · Minecraft Player ⛏️
-
-[![GitHub followers](https://img.shields.io/github/followers/maocat823?style=flat-square&logo=github&label=Follow)](https://github.com/maocat823)
-[![Bilibili](https://img.shields.io/badge/Bilibili-%E7%A9%BA%E9%97%B4-00AEEC?style=flat-square&logo=bilibili&logoColor=white)](https://space.bilibili.com/695116963?spm_id_from=333.1007.0.0)
-[![Profile views](https://komarev.com/ghpvc/?username=maocat823&style=flat-square&color=4caf50)](https://github.com/maocat823)
-
-</div>
-
-## 👨‍💻 About me
-
-- 🌱 目前正在认真学习 **C 语言**，打好编程基础
-- 🛠️ 熟悉 **Git**、**Docker**，也会一些基础的 **HTML** 和 **CSS**
-- 📚 接触过 **Python** 和 **Java**，持续探索适合自己的技术方向
-- ⛏️ 课余时间喜欢玩 **Minecraft** —— 在方块世界里搭建，也在代码世界里成长
-
-> Keep learning, keep building. 从每一行代码开始，让想法慢慢变成现实。
-
-## 🧰 Tech stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=c,git,docker,html,css,python,java,vscode&theme=dark" alt="C, Git, Docker, HTML, CSS, Python, Java and VS Code" />
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maocat823/maocat823/main/assets/maocat-night.webp">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maocat823/maocat823/main/assets/maocat-day.webp">
+    <img src="./assets/maocat-day.webp" width="100%" alt="MaoCat · 毛猫M · @maocat823，海边车站水彩横幅">
+  </picture>
 </p>
 
-## 📈 GitHub activity
+<p align="center"><strong>计算机专业学生 · C 语言初学者 · Minecraft&nbsp;玩家</strong></p>
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=maocat823&show_icons=true&theme=tokyonight&hide_border=true&locale=cn" alt="MaoCat's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=maocat823&layout=compact&theme=tokyonight&hide_border=true&locale=cn" alt="Most used languages" />
-</div>
+<p align="center">
+  <a href="https://github.com/maocat823?tab=followers"><img alt="GitHub 粉丝" src="https://img.shields.io/github/followers/maocat823?style=flat&amp;logo=github&amp;logoColor=white&amp;label=GitHub&amp;labelColor=405a71&amp;color=37748b"></a>
+  <a href="https://space.bilibili.com/695116963"><img alt="B 站 · 毛猫M" src="https://img.shields.io/badge/Bilibili-%E6%AF%9B%E7%8C%ABM-ab526c?style=flat&amp;logo=bilibili&amp;logoColor=white&amp;labelColor=405a71"></a>
+  <img alt="主页访客计数" src="https://komarev.com/ghpvc/?username=maocat823&amp;style=flat&amp;label=Views&amp;color=37748b">
+</p>
 
-## 🎮 Beyond code
+## <img src="./assets/icon-compass.svg" alt="" width="22" align="absmiddle"> 关于我
 
-```text
-Minecraft world seed: Curiosity + Patience + Creativity
-Current quest: Learn C → Build projects → Share what I make
-```
+<img src="./assets/sakura-cabin.svg" alt="像素小景，猫咪坐在樱花小屋前" width="36%" align="right">
 
-## 🤝 Find me
+你好，我是 **MaoCat**。我在 Minecraft 里搭小屋，也把它们搬上网页。
 
-- GitHub: [@maocat823](https://github.com/maocat823)
-- Bilibili: [我的 B 站主页](https://space.bilibili.com/695116963?spm_id_from=333.1007.0.0)
+- **正在学**　C 语言，从数组、函数练到指针。
+- **常用工具**　Git、Docker 和 VS Code。
+- **也在摸索**　HTML、CSS、Python 和 Java。
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=c,git,docker,html,css,python,java,vscode&amp;theme=dark">
+  <img width="288" src="https://skillicons.dev/icons?i=c,git,docker,html,css,python,java,vscode&amp;theme=light" alt="C、Git、Docker、HTML、CSS、Python、Java、VS Code">
+</picture>
 
-### Thanks for stopping by! ⭐
+## <img src="./assets/icon-projects.svg" alt="" width="22" align="absmiddle"> 做过的小项目
 
-</div>
+**[柠缘 · Lemonfate-Web](https://github.com/maocat823/Lemonfate-Web)**　`Minecraft`<br>
+从樱花小屋到双模式刷石机，来逛逛柠缘服务器。
+
+**[番茄钟 · Pomodoro Timer](https://github.com/maocat823/Pomodoro-Timer)**　`React` `TypeScript`<br>
+专注 25 分钟，铃响就休息。切到别的标签页也能看到倒计时。
+
+**[待办清单 · To-Do](https://github.com/maocat823/To-Do)**　`React` `TypeScript`<br>
+按分类筛选待办，给每件事设好优先级和截止日期。
+
+<p align="center">
+  <a href="https://github.com/maocat823?tab=repositories">全部仓库</a>　·　<a href="https://github.com/search?q=author%3Amaocat823&amp;type=commits">公开提交记录</a>
+</p>
+
+<p align="center"><em>Keep learning, keep building.</em></p>
+
+<img src="./assets/tide.svg" width="100%" alt="">
+
+<!-- 海岸横幅使用 Hanaroku152 主页所附的 coast-day.jpeg 和 coast-night.jpeg 重新排版。https://github.com/Hanaroku152/Hanaroku152 -->
