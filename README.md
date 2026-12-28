@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maocat823/maocat823/main/assets/maocat-night.webp">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maocat823/maocat823/main/assets/maocat-day.webp">
-    <img src="./assets/maocat-day.webp" width="100%" alt="MaoCat · 毛猫M · @maocat823，海边车站水彩横幅">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maocat823/maocat823/main/assets/ningyuan-night.webp">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maocat823/maocat823/main/assets/ningyuan-day.webp">
+    <img src="./assets/ningyuan-day.webp" width="100%" alt="MaoCat · 毛猫M · @maocat823，Minecraft 柠缘城的雪景与灯火">
   </picture>
 </p>
 
@@ -31,6 +31,8 @@
 
 ## <img src="./assets/icon-projects.svg" alt="" width="22" align="absmiddle"> 做过的小项目
 
+<img src="./assets/ai-six.svg" width="36%" align="right" alt="像素风的 Claude、GPT、Gemini、DeepSeek、Qwen 和豆包">
+
 **[柠缘 · Lemonfate-Web](https://github.com/maocat823/Lemonfate-Web)**　`Minecraft`<br>
 从樱花小屋到双模式刷石机，来逛逛柠缘服务器。
 
@@ -38,7 +40,7 @@
 专注 25 分钟，铃响就休息。切到别的标签页也能看到倒计时。
 
 **[待办清单 · To-Do](https://github.com/maocat823/To-Do)**　`React` `TypeScript`<br>
-按分类筛选待办，给每件事设好优先级和截止日期。
+按分类筛选待办，给每件事设好优先级和截止日期。<br clear="both">
 
 <p align="center">
   <a href="https://github.com/maocat823?tab=repositories">全部仓库</a>　·　<a href="https://github.com/search?q=author%3Amaocat823&amp;type=commits">公开提交记录</a>
@@ -48,4 +50,4 @@
 
 <img src="./assets/tide.svg" width="100%" alt="">
 
-<!-- 海岸横幅使用 Hanaroku152 主页所附的 coast-day.jpeg 和 coast-night.jpeg 重新排版。https://github.com/Hanaroku152/Hanaroku152 -->
+<!-- 像素插画 ai-six.svg 来自 Hanaroku152 的 GitHub 主页。https://github.com/Hanaroku152/Hanaroku152/blob/main/assets/ai-six.svg -->
