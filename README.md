@@ -46,6 +46,12 @@
   <a href="https://github.com/maocat823?tab=repositories">全部仓库</a>　·　<a href="https://github.com/search?q=author%3Amaocat823&amp;type=commits">公开提交记录</a>
 </p>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maocat823/maocat823/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/maocat823/maocat823/output/github-contribution-grid-snake.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/maocat823/maocat823/output/github-contribution-grid-snake.svg" alt="MaoCat 的 GitHub 贡献图，紫色贪吃蛇依次吃掉绿色方块">
+</picture>
+
 <p align="center"><em>Keep learning, keep building.</em></p>
 
 <img src="./assets/tide.svg" width="100%" alt="">
